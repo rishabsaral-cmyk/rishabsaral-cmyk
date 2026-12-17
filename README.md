@@ -1,8 +1,10 @@
 # Hi, I'm Rishabh Sharma
 
+> ## ▶ Portfolio: [rishabhsharma.co.in](https://rishabhsharma.co.in)
+> **Recruiters: start here — live demos of IGNITES, CarryLedger and Clipforge, plus my sales track record.**
+
 **I used to chase leads. Now I build the products that create them.**
 
-Portfolio: [rishabhsharma.co.in](https://rishabhsharma.co.in)
 
 Sales & business development professional turned freelance web product builder, based in Dehradun, India and open to relocation within India. Three years in Ontario, Canada — 15% fewer lost opportunities through CRM follow-up, 20% above weekly lead targets, 75–100 people engaged daily for 10–12 qualified leads per shift. Since October 2025 I've been building the web products that fix where leads leak: enquiry flows, document portals, live data boards, clip tooling.
 
