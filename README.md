@@ -8,11 +8,13 @@ Sales & business development professional turned freelance web product builder, 
 
 | Project | Status | What it is |
 |---|---|---|
-| **IGNITES Education Platform** | Live | Career guidance for students after Class 12: college discovery, career assessment, scholarship search, mentor booking. [Live site](https://honest-education-platform.vercel.app) · [Repository](https://github.com/rishabsaral-cmyk/honest-education-platform) |
-| **IGNITES Student Portal** | Live | Document submission, admin review and status tracking. [Live site](https://ignites-student-portal.vercel.app) · [Repository](https://github.com/rishabsaral-cmyk/ignites-student-portal) |
-| **CarryLedger** | Live | Funding-rate carry board for Indian crypto traders, ranking cash-and-carry positions across Delta and CoinDCX after fees, slippage and Indian tax, with a daily English/Hindi brief. [Live site](https://carryledger.ron918371.workers.dev) · [Repository](https://github.com/rishabsaral-cmyk/carryledger) |
-| **Clipforge** | Private beta | Turns long videos/podcasts into ranked, captioned 9:16 clips and explains why each moment was picked — evidence, scores, risk flags. 136 runs on my own instance; demo video in my portfolio, live walkthrough on request. |
+| **IGNITES Education Platform** | Client build — live demo | Career guidance for students after Class 12: college discovery, career assessment, scholarship search, mentor booking. [Live demo](https://honest-education-platform.vercel.app) · [Repository](https://github.com/rishabsaral-cmyk/honest-education-platform) |
+| **IGNITES Student Portal** | Client build — live demo | Document submission, admin review and status tracking. [Live demo](https://ignites-student-portal.vercel.app) · [Repository](https://github.com/rishabsaral-cmyk/ignites-student-portal) |
+| **CarryLedger** | Client build — live demo | Funding-rate carry board for Indian crypto traders, ranking cash-and-carry positions across Delta and CoinDCX after fees, slippage and Indian tax, with a daily English/Hindi brief. [Live demo](https://carryledger.ron918371.workers.dev) · [Repository](https://github.com/rishabsaral-cmyk/carryledger) |
+| **Clipforge** | Private beta | Turns long videos/podcasts into ranked, captioned 9:16 clips and explains why each moment was picked — evidence, scores, risk flags. Demo video in my portfolio, live walkthrough on request. |
 | **Reyloq** | In development | You come across something useful while doom-scrolling — a new app idea, feature, or skill to explore — and working on it is as easy as sharing a reel. Just share; Reyloq takes it from there. Concept/design on main, Phase 1 implementation in open draft PRs, not merged or deployed yet. |
+
+IGNITES (platform and student portal) and CarryLedger were each built for a client; the linked versions are shareable prototype/demo versions. Clipforge is my own product in private beta, and Reyloq is my own product in development. No client names, user numbers, revenue, or outcome metrics are claimed for the client builds.
 
 ## What I do
 - Lead-focused landing pages and enquiry/onboarding flows
