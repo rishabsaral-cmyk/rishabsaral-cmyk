@@ -9,7 +9,7 @@ Since October 2025 I've been doing freelance web and digital projects, building 
 ## Selected projects
 - **IGNITES Education Platform** — career-guidance platform for students after Class 12: college discovery, career assessment, scholarship search, and mentor booking. Live: https://honest-education-platform.vercel.app
 - **IGNITES Student Portal** — student document-submission portal with admin dashboard and email notifications. Live: https://ignites-student-portal.vercel.app
-- **CarryLedger** — live funding-rate carry board for Indian crypto traders, ranking cash-and-carry positions across Delta and CoinDCX after costs and Indian tax, with a daily plain-English and Hindi brief. Live: https://carryledger.workers.dev · Repository: https://github.com/rishabsaral-cmyk/carryledger
+- **CarryLedger** — live funding-rate carry board for Indian crypto traders, ranking cash-and-carry positions across Delta and CoinDCX after costs and Indian tax, with a daily plain-English and Hindi brief. Live: https://carryledger.ron918371.workers.dev · Repository: https://github.com/rishabsaral-cmyk/carryledger
 - **Clipforge** — in private development: turns long videos and podcasts into ranked, captioned 9:16 clips and explains why each moment was picked. Happy to walk through it on request.
 - **Reyloq** — in private development (early stage): turns saved videos, articles, and ideas into evidence-backed, project-specific briefs and actions for coding agents. Happy to walk through it on request.
 
