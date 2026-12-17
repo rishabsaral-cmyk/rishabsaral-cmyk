@@ -2,6 +2,8 @@
 
 **I used to chase leads. Now I build the products that create them.**
 
+Portfolio: [rishabhsharma.co.in](https://rishabhsharma.co.in)
+
 Sales & business development professional turned freelance web product builder, based in Dehradun, India and open to relocation within India. Three years in Ontario, Canada — 15% fewer lost opportunities through CRM follow-up, 20% above weekly lead targets, 75–100 people engaged daily for 10–12 qualified leads per shift. Since October 2025 I've been building the web products that fix where leads leak: enquiry flows, document portals, live data boards, clip tooling.
 
 ## Selected projects — honest status labels
@@ -24,4 +26,5 @@ IGNITES (platform and student portal) and CarryLedger were each built for a clie
 
 ## Get in touch
 - Email: rishabsaral@gmail.com
+- Portfolio: https://rishabhsharma.co.in
 - LinkedIn: https://www.linkedin.com/in/rishabh-sharma-bd
