@@ -1,23 +1,25 @@
 # Hi, I'm Rishabh Sharma
 
-Sales & business development professional turned freelance web developer, based in Dehradun, India and open to relocation within India.
+**I used to chase leads. Now I build the products that create them.**
 
-I build websites and web products the way a salesperson thinks: a clear offer, an easy way to enquire, and a page that works on a phone. My background is in lead generation and customer-facing sales — 20% above lead targets, 75–100 people engaged per day, 10–12 qualified leads per shift, and a 15% reduction in lost opportunities through CRM follow-up — and I bring that same focus on conversion to every product I build.
+Sales & business development professional turned freelance web product builder, based in Dehradun, India and open to relocation within India. Three years in Ontario, Canada — 15% fewer lost opportunities through CRM follow-up, 20% above weekly lead targets, 75–100 people engaged daily for 10–12 qualified leads per shift. Since October 2025 I've been building the web products that fix where leads leak: enquiry flows, document portals, live data boards, clip tooling.
 
-Since October 2025 I've been doing freelance web and digital projects, building webpages, small-business websites, and web applications end to end: client communication, design, development, deployment, and updates.
+## Selected projects — honest status labels
 
-## Selected projects
-- **IGNITES Education Platform** — career-guidance platform for students after Class 12: college discovery, career assessment, scholarship search, and mentor booking. Live: https://honest-education-platform.vercel.app
-- **IGNITES Student Portal** — student document-submission portal with admin dashboard and email notifications. Live: https://ignites-student-portal.vercel.app
-- **CarryLedger** — live funding-rate carry board for Indian crypto traders, ranking cash-and-carry positions across Delta and CoinDCX after costs and Indian tax, with a daily plain-English and Hindi brief. Live: https://carryledger.ron918371.workers.dev · Repository: https://github.com/rishabsaral-cmyk/carryledger
-- **Clipforge** — in private development: turns long videos and podcasts into ranked, captioned 9:16 clips and explains why each moment was picked. Happy to walk through it on request.
-- **Reyloq** — in private development (early stage): turns saved videos, articles, and ideas into evidence-backed, project-specific briefs and actions for coding agents. Happy to walk through it on request.
+| Project | Status | What it is |
+|---|---|---|
+| **IGNITES Education Platform** | Live | Career guidance for students after Class 12: college discovery, career assessment, scholarship search, mentor booking. [Live site](https://honest-education-platform.vercel.app) |
+| **IGNITES Student Portal** | Live | Document submission, admin review and status tracking, reference-code authentication. [Live site](https://ignites-student-portal.vercel.app) |
+| **CarryLedger** | Live | Funding-rate carry board for Indian crypto traders, ranking cash-and-carry positions across Delta and CoinDCX after fees, slippage and Indian tax, with a daily English/Hindi brief. [Live site](https://carryledger.ron918371.workers.dev) · [Repository](https://github.com/rishabsaral-cmyk/carryledger) |
+| **Clipforge** | Private beta | Turns long videos/podcasts into ranked, captioned 9:16 clips and explains why each moment was picked — evidence, scores, risk flags. 136 runs on my own instance; demo video in my portfolio, live walkthrough on request. |
+| **Reyloq** | In development | You come across something useful while doom-scrolling — a new app idea, feature, or skill to explore — and working on it is as easy as sharing a reel. Just share; Reyloq takes it from there. Concept/design on main, Phase 1 implementation in open draft PRs, not merged or deployed yet. |
 
 ## What I do
-- Lead-focused landing pages and small-business websites
-- Web applications with enquiry, booking, and document workflows
+- Lead-focused landing pages and enquiry/onboarding flows
+- Web applications with booking, document, and admin-review workflows
 - CRM follow-up and pipeline processes that reduce lost leads
-- Client communication, revisions, and updates end to end
+- Demos of working products, not slideware
 
 ## Get in touch
-rishabsaral@gmail.com
+- Email: rishabsaral@gmail.com
+- LinkedIn: https://www.linkedin.com/in/rishabh-sharma-bd
